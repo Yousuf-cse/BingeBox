@@ -9,6 +9,8 @@ export default function Index() {
     <View className="flex-1 items-center justify-center">
       <Text className="text-5xl text-dark-200 font-bold">Farm Guru</Text>
       <Link href="/onbording">onboarding</Link>
+      <Link href={{pathname:"/movie/[id]", params: {id:"avengers"}}}>Avengers movie</Link>
+      
     </View>
   );
 }

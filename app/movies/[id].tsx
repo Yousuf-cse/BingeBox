@@ -1,14 +1,14 @@
 import React from 'react'
 import { StyleSheet, Text, View } from 'react-native'
 
-const onbording = () => {
+const MovieDetails = () => {
   return (
     <View>
-      <Text>onbording</Text>
+      <Text>movieDetails</Text>
     </View>
   )
 }
 
-export default onbording
+export default MovieDetails
 
 const styles = StyleSheet.create({})

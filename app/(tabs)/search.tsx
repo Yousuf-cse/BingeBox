@@ -1,10 +1,11 @@
 import React from 'react'
-import { StyleSheet, Text, View } from 'react-native'
+import { StyleSheet, Text, View, Image } from 'react-native'
+import { icons } from '@/constants/icons'
 
 const search = () => {
   return (
-   <View className="flex-1 items-center justify-center">
-      <Text className="text-5xl text-dark-200 font-bold">Search</Text>
+   <View className="flex-row items-center bg-dark-200 rounded-full px-5 py-4">
+      <Image source={icons.search} className="size-5" resizeMode="contain" tintColor="#ab8bff"/>
     </View>
   )
 }
